@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "586502467004",
+    "project_id": "yemeni-school-app",
+    "storage_bucket": "yemeni-school-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586502467004:android:c7b307c6e4838bd81b8fb9",
+        "android_client_info": {
+          "package_name": "com.example.yemeni_school_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpn6WHaItK90RN19okjeYWJLI2zat9YRk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
